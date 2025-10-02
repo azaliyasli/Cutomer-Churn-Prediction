@@ -45,7 +45,7 @@ ann.fit(X_train, y_train, batch_size=32, epochs=100)
 y_pred = ann.predict(X_test)
 y_pred = (y_pred > 0.5).astype(int)
 
-#Validation
+#Evaluation
 cm = confusion_matrix(y_test, y_pred)
 print(cm)
 acc = accuracy_score(y_test, y_pred)
